@@ -1,0 +1,30 @@
+Trust and question rows pulled: 7930
+Ranked rows kept: 102
+Removed or consolidated (first applicable reason):
+  Other question or national value: 7670
+  Fewer than 100 answers in either year: 43
+  Unavailable value: 12
+  Second item paired with first: 102
+  Unpaired question: 1
+
+
+Ranking: Rank by the smaller of the two yearly percentage-point gaps, rounded to one decimal. Use trust code to break ties.
+Method: On the Year on year scores sheet, compare information about support for immediate side effects (Q46) with definitely being able to discuss managing longer-term effects (Q48). Subtract Q48 from Q46 for each year before rounding. Require 100 answers per question in both years to reduce small-sample variation.
+Limits: The questions, respondents and thresholds for positive answers differ. These are unadjusted trust scores, not a measure of change in the same people, insurance coverage, need for treatment or trust performance.
+
+10 random ranked rows, without replacement. Python seed 161226.
+Rank | Trust code | Trust | Smaller gap (pp) | 2024 immediate % | 2024 longer term % | 2025 immediate % | 2025 longer term % | Q46 n 2024 | Q48 n 2024 | Q46 n 2025 | Q48 n 2025
+29 | RJZ | King's College Hospital NHS Foundation Trust | 32.4 | 85.8 | 53.3 | 89.6 | 57.0 | 246 | 255 | 182 | 223
+61 | RCD | Harrogate and District NHS Foundation Trust | 29.8 | 93.1 | 58.3 | 96.2 | 66.4 | 216 | 211 | 237 | 232
+102 | REM | Liverpool University Hospitals NHS Foundation Trust | 17.6 | 89.5 | 62.3 | 87.3 | 69.7 | 220 | 244 | 252 | 290
+6 | RWH | East and North Hertfordshire Teaching NHS Trust | 38.3 | 86.9 | 47.3 | 85.3 | 47.0 | 673 | 728 | 692 | 698
+36 | RVV | East Kent Hospitals University NHS Foundation Trust | 32.2 | 84.5 | 50.6 | 83.9 | 51.7 | 701 | 724 | 645 | 712
+60 | RWW | Warrington and Halton Teaching Hospitals NHS Foundation Trust | 30.0 | 83.5 | 53.4 | 87.3 | 55.4 | 109 | 116 | 126 | 148
+40 | RWE | University Hospitals of Leicester NHS Trust | 31.5 | 87.6 | 47.7 | 83.9 | 52.4 | 715 | 786 | 677 | 719
+44 | RHQ | Sheffield Teaching Hospitals NHS Foundation Trust | 31.1 | 90.3 | 58.3 | 90.9 | 59.8 | 878 | 919 | 769 | 803
+52 | RYR | University Hospitals Sussex NHS Foundation Trust | 30.6 | 81.6 | 50.9 | 84.6 | 46.2 | 516 | 532 | 518 | 535
+99 | RK5 | Sherwood Forest Hospitals NHS Foundation Trust | 22.1 | 85.2 | 63.1 | 88.8 | 57.1 | 189 | 195 | 170 | 177
+
+Sources
+2025 national survey · trust workbook https://www.ncpes.co.uk/wp-content/uploads/2026/07/DT1.1-NCPES25_Excel-Data-Table_Trust_Final.xlsx
+Survey publisher https://www.ncpes.co.uk/latest-local-results/
